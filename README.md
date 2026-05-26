@@ -60,6 +60,7 @@ Includes:
 - daily quests
 - progress tracking
 
+https://pocketgannety.streamlit.app/
 ---
 
 ## Screenshots
